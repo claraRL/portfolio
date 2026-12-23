@@ -1,0 +1,111 @@
+<!DOCTYPE HTML>
+<html lang="fr">
+    <head>
+        <title>Gestion de Parc Informatique | Clara RALU--LEROY</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+        <style>
+            .zoomable-img { cursor: pointer; transition: transform 0.2s ease; }
+            .zoomable-img:hover { opacity: 0.9; }
+            .image-modal { display: none; position: fixed; z-index: 1000; padding-top: 60px; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.85); text-align: center; }
+            .modal-content-img { max-width: 90%; max-height: 80vh; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+            .close-modal { position: absolute; top: 25px; right: 35px; color: #f1f1f1; font-size: 40px; font-weight: bold; cursor: pointer; }
+        </style>
+    </head>
+    <body class="is-preload">
+
+        <!-- Wrapper -->
+            <div id="wrapper">
+
+                <!-- Header -->
+                    <header id="header">
+                        <a href="index.html" class="logo">Portfolio | Clara RALU--LEROY</a>
+                    </header>
+
+                <!-- Main -->
+                    <div id="main">
+
+                        <!-- Main Post -->
+                        <section class="post">
+                             <p style="text-align: center; font-style: italic; font-weight: bold; margin-top: -15px; margin-bottom: 30px; color: #555;">
+                                Projet Plateforme Web (2025) • Équipe de 5 personnes
+                            </p>
+
+                            <header class="major">
+                                <h1>Gestion d'un Parc Informatique</h1>
+                                <p>Application Web, Sécurité, Déploiement Raspberry Pi et Méthodes Agiles</p>
+                            </header>
+                           
+
+                            <!-- Bouton de retour -->
+                            <ul class="actions" style="margin-bottom: 30px;">
+                                <li><a href="index.html" class="button icon solid fa-arrow-left">Retour au portfolio</a></li>
+                            </ul>
+
+                            <div class="project-meta" style="color: #000000; margin-bottom: 15px;">
+                                <span><strong>Contexte :</strong> Projet Plateforme Web (2025)</span> |
+                                <span><strong>Équipe :</strong> 5 personnes</span>
+                            </div>
+
+                            <!-- Aperçu avec zoom -->
+                            <div class="image fit" style="background-color: #f7f3e3; border-radius: 8px; padding: 10px; border: 1px solid #d4ceb8; margin-bottom: 25px;">
+                                <img src="images/inventaire.png" alt="Aperçu plateforme web" class="zoomable-img" onclick="openModal(this.src)" style="width: 100%; max-height: 400px; object-fit: contain;" />
+                            </div>
+                            <p style="font-size: 0.85rem; font-style: italic; text-align: center; margin-bottom: 25px;">(Clique sur l'image pour l'agrandir)</p>
+
+                            <!-- Modale d'agrandissement -->
+                            <div id="imgModal" class="image-modal" onclick="closeModal()">
+                                <span class="close-modal">&times;</span>
+                                <img class="modal-content-img" id="modalImg">
+                            </div>
+
+                            <p><strong>Objectif du projet :</strong><br>
+                            Concevoir et déployer une application web permettant à une entreprise de centraliser, suivre et inventorier l'ensemble de ses équipements informatiques de manière sécurisée.</p>
+
+                            <p><strong>Mes réalisations & Solutions techniques :</strong></p>
+                            <ul style="margin-top: -10px; margin-bottom: 20px; text-align: left; line-height: 1.8;">
+                                <li><strong>Backend & Données :</strong> Développement en PHP et création d'une base de données relationnelle (6 tables) pour le suivi de plus de 100 équipements.</li>
+                                <li><strong>Sécurité :</strong> Intégration d'un système d'authentification robuste avec des droits d'accès différenciés (Administrateur / Utilisateur).</li>
+                                <li><strong>Déploiement :</strong> Configuration et mise en ligne de l'application sur un serveur embarqué <strong>Raspberry Pi 4</strong> (architecture ARM).</li>
+                                <li><strong>Gestion de projet :</strong> Utilisation de la méthode Agile/Scrum découpée en 4 sprints, calcul des charges et gestion des risques.</li>
+                            </ul>
+
+                            <p><strong>Compétences mises en œuvre :</strong><br>
+                                <span class="badge">PHP</span> <span class="badge">SQL</span> <span class="badge">HTML / CSS</span> <span class="badge">Raspberry Pi</span>
+                                <span class="badge">Méthodes Agiles / Scrum</span> <span class="badge">Gestion des risques</span> <span class="badge">Git / GitHub</span>
+                            </p>
+
+                            <ul class="actions" style="margin-top: 30px;">
+                                <li><a href="https://github.com/claraRL/S.A.-3-2025-2026" class="button primary" target="_blank">Voir le dépôt GitHub (Fork du projet)</a></li>
+                            </ul>
+                        </section>
+                        
+                        <ul class="actions" style="margin-bottom: 30px;">
+                            <li><a href="index.html" class="button icon solid fa-arrow-left">Retour au portfolio</a></li>
+                        </ul>
+                    </div>
+
+
+        <!-- Scripts -->
+            <script src="assets/js/jquery.min.js"></script>
+            <script src="assets/js/jquery.scrollex.min.js"></script>
+            <script src="assets/js/jquery.scrolly.min.js"></script>
+            <script src="assets/js/browser.min.js"></script>
+            <script src="assets/js/breakpoints.min.js"></script>
+            <script src="assets/js/util.js"></script>
+            <script src="assets/js/main.js"></script>
+            <script>
+                function openModal(src) {
+                    const modal = document.getElementById("imgModal");
+                    const modalImg = document.getElementById("modalImg");
+                    modal.style.display = "block";
+                    modalImg.src = src;
+                }
+                function closeModal() {
+                    document.getElementById("imgModal").style.display = "none";
+                }
+            </script>
+    </body>
+</html>

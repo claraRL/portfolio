@@ -1,0 +1,141 @@
+<!DOCTYPE HTML>
+<html lang="fr">
+    <head>
+        <title>Application de Cagnotte | Clara RALU--LEROY</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+        <style>
+            .zoomable-img { cursor: pointer; transition: transform 0.2s ease; }
+            .zoomable-img:hover { opacity: 0.9; }
+            .image-modal { display: none; position: fixed; z-index: 1000; padding-top: 60px; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.85); text-align: center; }
+            .modal-content-img { max-width: 90%; max-height: 80vh; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+            .close-modal { position: absolute; top: 25px; right: 35px; color: #f1f1f1; font-size: 40px; font-weight: bold; cursor: pointer; }
+        </style>
+    </head>
+    <body class="is-preload">
+
+        <!-- Wrapper -->
+            <div id="wrapper">
+
+                <!-- Header -->
+                    <header id="header">
+                        <a href="index.html" class="logo">Portfolio | Clara RALU--LEROY</a>
+                    </header>
+
+                <!-- Main -->
+                    <div id="main">
+
+                        <!-- Main Post / Section Détails -->
+                        <section class="post">
+                             <p style="text-align: center; font-style: italic; font-weight: bold; margin-top: -15px; margin-bottom: 30px; color: #555;">
+                                Projet Individuel (2025)
+                            </p>
+                            <header class="major">
+                                <h1>Application de Cagnotte<br />(Python / Flask)</h1>
+                                <p>Architecture N-Tier, Sécurité et Gestion de Dépenses</p>
+                            </header>
+
+                            <!-- Bouton de retour -->
+                            <ul class="actions" style="margin-bottom: 30px;">
+                                <li><a href="index.html" class="button icon solid fa-arrow-left">Retour au portfolio</a></li>
+                            </ul>
+
+                            <!-- Objectif -->
+                            <p><strong>Objectif du projet :</strong><br>
+                            Concevoir et développer une application de gestion de dépenses de groupe (type Tricount) de bout en bout, reposant sur une architecture logicielle rigoureuse (n-tier) garantissant la séparation des responsabilités entre l'interface, la logique métier et les données.</p>
+
+                            <hr />
+
+                            <!-- Réalisations & Solutions techniques -->
+                            <h3>Mes réalisations & Solutions techniques</h3>
+                            <ul style="line-height: 1.8; margin-bottom: 30px;">
+                                <li><strong>Architecture tri-interface :</strong> Application connectée à une même logique métier en Python (3 accès distincts : Interface Web via Flask, API REST et Interface en Ligne de Commande via Click) avec une base de données SQLite gérée par SQLAlchemy.</li>
+                                <li><strong>Sécurité & Accès :</strong> Mise en place d'une authentification (HTTP Basic Auth) sécurisée et d'une gestion fine des rôles (Administrateur / Utilisateur).</li>
+                                <li><strong>Conception modulaire :</strong> Séparation stricte des composants (modèles, vues, domaine, accès aux données) pour assurer une maintenabilité et une évolutivité optimales du code.</li>
+                            </ul>
+
+                            <hr />
+
+                            <!-- Galerie des deux captures d'écran avec zoom -->
+                            <h3>Aperçu de l'application</h3>
+                            <p>Découvrez ci-dessous les principales interfaces de l'application :</p>
+
+                            <div class="row" style="margin-bottom: 40px;">
+                                <!-- Capture 1 : Accueil -->
+                                <div class="col-6 col-12-small">
+                                    <h4>1. Page d'accueil</h4>
+                                    <div class="image fit" style="background-color: #f7f3e3; border-radius: 8px; padding: 10px; border: 1px solid #d4ceb8;">
+                                        <img src="images/home.png" alt="Page d'accueil des cagnottes" class="zoomable-img" onclick="openModal(this.src)" style="width: 100%; height: 240px; object-fit: contain;" />
+                                    </div>
+                                     <p style="font-size: 0.9rem; font-style: italic;">Vue principale listant les cagnottes actives et intégrant le formulaire de création de nouvelles cagnottes.</p>
+                                    <p style="font-size: 0.9rem; font-style: italic;">Clique pour agrandir la vue principale.</p>
+                                </div>
+
+                                <!-- Capture 2 : Détails / Dépenses -->
+                                <div class="col-6 col-12-small">
+                                    <h4>2. Vue détaillée</h4>
+                                    <div class="image fit" style="background-color: #f7f3e3; border-radius: 8px; padding: 10px; border: 1px solid #d4ceb8;">
+                                        <img src="images/details.png" alt="Vue détaillée et dépenses" class="zoomable-img" onclick="openModal(this.src)" style="width: 100%; height: 240px; object-fit: contain;" />
+                                    </div>
+                                    <p style="font-size: 0.9rem; font-style: italic;">Page de détail d'une cagnotte affichant le suivi des dépenses, les participants et le calcul automatisé des parts.</p>
+                                    <p style="font-size: 0.9rem; font-style: italic;">Clique pour agrandir la vue des détails.</p>
+                                </div>
+                            </div>
+
+                            <!-- Modale d'agrandissement (cachée par défaut) -->
+                            <div id="imgModal" class="image-modal" onclick="closeModal()">
+                                <span class="close-modal">&times;</span>
+                                <img class="modal-content-img" id="modalImg">
+                            </div>
+
+                            <!-- Compétences -->
+                            <p><strong>Compétences mises en œuvre :</strong><br>
+                                <span class="badge">Python</span> 
+                                <span class="badge">Flask</span> 
+                                <span class="badge">SQLAlchemy</span> 
+                                <span class="badge">API REST</span> 
+                                <span class="badge">SQLite</span> 
+                                <span class="badge">Click</span> 
+                                <span class="badge">Architecture N-Tier</span>
+                                <span class="badge">Git / GitHub</span>
+                            </p>
+
+                            <!-- Lien GitHub -->
+                            <ul class="actions" style="margin-top: 30px;">
+                                <li><a href="https://github.com/claraRL/Architecture-log" class="button primary" target="_blank">Voir le dépôt GitHub complet</a></li>
+                            </ul>
+                        </section>
+
+                        <!-- Bouton de retour -->
+                            <ul class="actions" style="margin-bottom: 30px;">
+                                <li><a href="index.html" class="button icon solid fa-arrow-left">Retour au portfolio</a></li>
+                            </ul>
+
+                    </div>
+
+            </div>
+
+        <!-- Scripts -->
+            <script>
+                function openModal(src) {
+                    const modal = document.getElementById("imgModal");
+                    const modalImg = document.getElementById("modalImg");
+                    modal.style.display = "block";
+                    modalImg.src = src;
+                }
+
+                function closeModal() {
+                    document.getElementById("imgModal").style.display = "none";
+                }
+            </script>
+            <script src="assets/js/jquery.min.js"></script>
+            <script src="assets/js/jquery.scrollex.min.js"></script>
+            <script src="assets/js/jquery.scrolly.min.js"></script>
+            <script src="assets/js/browser.min.js"></script>
+            <script src="assets/js/breakpoints.min.js"></script>
+            <script src="assets/js/util.js"></script>
+            <script src="assets/js/main.js"></script>
+    </body>
+</html>

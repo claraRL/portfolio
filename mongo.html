@@ -1,0 +1,93 @@
+<!DOCTYPE HTML>
+<html lang="fr">
+    <head>
+        <title>De-RDF-to-MongoDB | Clara RALU--LEROY</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+        <style>
+            .zoomable-img { cursor: pointer; transition: transform 0.2s ease; }
+            .zoomable-img:hover { opacity: 0.9; }
+            .image-modal { display: none; position: fixed; z-index: 1000; padding-top: 60px; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.85); text-align: center; }
+            .modal-content-img { max-width: 90%; max-height: 80vh; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+            .close-modal { position: absolute; top: 25px; right: 35px; color: #f1f1f1; font-size: 40px; font-weight: bold; cursor: pointer; }
+        </style>
+    </head>
+    <body class="is-preload">
+
+        <!-- Wrapper -->
+            <div id="wrapper">
+
+                <!-- Header -->
+                    <header id="header">
+                        <a href="index.html" class="logo">Portfolio | Clara RALU--LEROY</a>
+                    </header>
+
+                <!-- Main -->
+                    <div id="main">
+
+                        <!-- Main Post -->
+                        <section class="post">
+                            <header class="major">
+                                <h1>De-RDF-to-MongoDB</h1>
+                                <p>Web Sémantique, Transformation et Base de Données NoSQL</p>
+                            </header>
+
+                            <p style="text-align: center; font-style: italic; font-weight: bold; margin-top: -15px; margin-bottom: 30px; color: #555;">
+                                Projet individuel (Cours MongoDB)
+                            </p>
+
+                            <!-- Bouton de retour -->
+                            <ul class="actions" style="margin-bottom: 30px;">
+                                <li><a href="index.html" class="button icon solid fa-arrow-left">Retour au portfolio</a></li>
+                            </ul>
+
+                            <p><strong>Objectif du projet :</strong><br>
+                            Traiter, transformer et stocker des structures de données complexes issues du web sémantique vers une base de données NoSQL.</p>
+
+                            <p><strong>Mes réalisations & Solutions techniques :</strong></p>
+                            <ul style="margin-top: -10px; margin-bottom: 20px; text-align: left; line-height: 1.8;">
+                                <li><strong>Traitement de données :</strong> Parsing et manipulation de fichiers de données structurées (RDF).</li>
+                                <li><strong>Intégration NoSQL :</strong> Connexion et écriture automatisée des flux transformés dans une base de données <strong>MongoDB</strong> via des scripts <strong>Python</strong>.</li>
+                                <li><strong>Architecture du code :</strong> Scripts modulaires, propres et versionnés.</li>
+                            </ul>
+
+                            <!-- Emplacement visuel optionnel (si tu ajoutes une image plus tard) -->
+                            <!--
+                            <div class="image fit" style="background-color: #f7f3e3; border-radius: 8px; padding: 10px; border: 1px solid #d4ceb8; margin-bottom: 25px;">
+                                <img src="images/rdf-mongodb.png" alt="Aperçu De-RDF-to-MongoDB" class="zoomable-img" onclick="openModal(this.src)" style="width: 100%; max-height: 400px; object-fit: contain;" />
+                            </div>
+                            -->
+
+                            <p><strong>Compétences mises en œuvre :</strong><br>
+                                <span class="badge">Python</span> <span class="badge">MongoDB</span> <span class="badge">NoSQL</span> <span class="badge">Git / GitHub</span>
+                                <span class="badge">Traitement de données</span>
+                            </p>
+
+                            <ul class="actions" style="margin-top: 30px;">
+                                <li><a href="https://github.com/claraRL/De-RDF-to-MongoDB" class="button primary" target="_blank">Voir le dépôt GitHub</a></li>
+                            </ul>
+                        </section>
+                        <!-- Bouton de retour -->
+                        <ul class="actions" style="margin-bottom: 30px;">
+                            <li><a href="index.html" class="button icon solid fa-arrow-left">Retour au portfolio</a></li>
+                        </ul>
+                    </div>
+                    
+            </div>
+
+        <!-- Scripts -->
+            <script>
+                function openModal(src) {
+                    const modal = document.getElementById("imgModal");
+                    const modalImg = document.getElementById("modalImg");
+                    modal.style.display = "block";
+                    modalImg.src = src;
+                }
+                function closeModal() {
+                    document.getElementById("imgModal").style.display = "none";
+                }
+            </script>
+    </body>
+</html>
