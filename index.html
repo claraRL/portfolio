@@ -1,12 +1,50 @@
 <!DOCTYPE HTML>
 <html lang="fr">
+	</style>
 	<head>
 		<title>Portfolio | Clara RALU--LEROY</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
+	<style>
+		#main > section.tab-section { display: none; }
+		#main > section.tab-section.is-active { display: block; }
+		#main > hr.tab-divider { display: none; }
+
+		/* Réduit la taille générale du texte */
+		html { font-size: 12pt !important; }
+
+		#projets .posts {
+			display: grid !important;
+			grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+			gap: 1.5rem;
+			width: 100% !important;
+			max-width: 1200px;
+			margin: 0 auto;
+		}
+		#projets .posts > article {
+			width: auto !important;
+			min-width: 0;
+			margin: 0 !important;
+			padding: 1.5rem !important;
+		}
+		#projets .post p,
+		#projets .project-meta {
+			text-align: left !important;
+			font-size: 0.95rem;
+			line-height: 1.7;
+		}
+		#projets .post ul.actions {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.75rem;
+			margin-left: 0;
+			padding-left: 0;
+		}
+		#projets .post ul.actions li { padding: 0; }
+	</style>
 	<body class="is-preload">
 
 		<!-- Wrapper -->
@@ -16,9 +54,10 @@
 					<div id="intro">
 						<h1>Clara<br />
 						RALU--LEROY</h1>
-						<p class="pres">Étudiante en 3e année de BUT Informatique à l'IUT de Vélizy, <br />
-						à la recherche d'une alternance d'un an en développement logiciel (Python, Java/Web)<br /> 
-						et en Assurance Qualité.</p>
+						<p class="pres">Étudiante en 3e année de BUT Informatique à l'IUT de Vélizy,<br />
+							à la recherche d'un stage de 3 à 5 mois en développement logiciel (Python, Java/Web)<br />
+							à partir du 8 mars 2027.<br /> 
+						</p>
 						<ul class="actions">
 							<li><a href="#nav" class="button icon solid solo fa-arrow-down scrolly">Découvrir mon portfolio</a></li>
 						</ul>
@@ -30,6 +69,7 @@
 						<li class="active"><a href="#accueil">Qui suis-je ?</a></li>
 						<li><a href="#projets">Projets Académiques</a></li>
 						<li><a href="#experiences">Expérience Pro</a></li>
+						<li><a href="#softskills">Soft Skills</a></li>
 						<li><a href="#parcours">Formations & Compétences</a></li>
 					</ul>
 				</nav>
@@ -44,19 +84,19 @@
 
 						<!-- Photo de profil -->
 						<div style="display: flex; justify-content: center; align-items: center; margin: 20px auto 40px auto;">
-						   <img src="images/clara_photo.jpg" alt="Clara RALU--LEROY" style="width: 250px; height: 250px; object-fit: cover; object-position: center 10%; border-radius: 50%;" />
+						   <img src="images/clara_photo2.jpg" alt="Clara RALU--LEROY" style="width: 250px; height: 250px; object-fit: cover; object-position: center 10%; border-radius: 50%;" />
 						</div>
 
 						<p>
-						   Bonjour ! Je m'appelle <strong>Clara RALU--LEROY</strong>. Actuellement en 3ème année de <strong>BUT Informatique</strong> à l'IUT de Vélizy (UVSQ), je me spécialise en développement et intégration d'applications.
+						   Bonjour ! Je m'appelle <strong>Clara RALU--LEROY</strong>. Actuellement en 3e année de <strong>BUT Informatique</strong> à l'IUT de Vélizy (UVSQ), je me spécialise en développement et intégration d'applications.
 						   Mon parcours est axé sur l'informatique : après une première année en double diplôme Sciences de la vie / Informatique et une deuxième année en Licence Informatique, j'ai rejoint le BUT pour renforcer mes compétences pratiques.
 						</p>
 						<p>
-						   <strong>Mon projet professionnel :</strong> Je recherche activement une <strong>alternance d'un an en tant que Développeuse Informatique (Logiciel / Full-Stack) ou Testeuse QA</strong>. Mon rythme est d'une semaine en entreprise et une semaine à l'IUT.
+						   <strong>Mon projet professionnel :</strong> je recherche un <strong>stage de fin de BUT en développement logiciel ou en test (QA)</strong>, de 3 à 5 mois, à partir du 8 mars 2027.
 						</p>
 
 						<ul class="actions special">
-							<li><a href="assets/docs/CV_Clara_Ralu_Leroy.pdf" download class="button primary" target="_blank">Télécharger mon CV (PDF)</a></li>
+							<li><a href="assets/docs/CV Clara Ralu--Leroy - Stage Développeur logiciel.pdf" download class="button primary" target="_blank">Télécharger mon CV (PDF)</a></li>
 						</ul>
 						
 						<!-- Liens rapides de contact sous forme de liste propre -->
@@ -82,93 +122,83 @@
 
 						   <!-- PROJET 1 : PLATEFORME WEB GESTION PARC INFO -->
 						   <article class="post">
-							  <header>
-								 <h3>Gestion d'un Parc Informatique</h3>
-							  </header>
-							  <div class="project-meta" style="color: #000000; margin-bottom: 15px;">
-								 <span><strong>Contexte :</strong> Projet Plateforme Web (2025)</span> |
-								 <span><strong>Équipe :</strong> 5 personnes</span>
-							  </div>
+                              <header>
+                                 <h3>Gestion d'un Parc Informatique</h3>
+                              </header>
+                              <div class="project-meta" style="color: #000000; margin-bottom: 15px;">
+                                 <span><strong>Contexte :</strong> Projet Plateforme Web (2025)</span> |
+                                 <span><strong>Équipe :</strong> 5 personnes</span>
+                              </div>
 
-							  <div class="image fit"><img src="images/inventaire.png" alt="Aperçu plateforme web" /></div>
+                              <div class="image fit" style="background-color: #f7f3e3; border-radius: 8px;">
+                                 <img src="images/inventaire.png" alt="Aperçu plateforme web" style="width: 100%; height: 200px; object-fit: contain;" />
+                              </div>
 
-							  <p><strong>Objectif du projet :</strong><br>
-							  Concevoir et déployer une application web permettant à une entreprise de centraliser, suivre et inventorier l'ensemble de ses équipements informatiques de manière sécurisée.</p>
+                              <p><strong>Objectif du projet :</strong><br>
+                              Concevoir et déployer un site web permettant à une entreprise de centraliser, suivre et inventorier l'ensemble de ses équipements informatiques de manière sécurisée.</p>
 
-							  <p><strong>Mes réalisations & Solutions techniques :</strong></p>
-							  <ul style="margin-top: -10px; margin-bottom: 20px; text-align: left;">
-								 <li><strong>Backend & Données :</strong> Développement en PHP et création d'une base de données relationnelle (6 tables) pour le suivi de plus de 100 équipements.</li>
-								 <li><strong>Sécurité :</strong> Intégration d'un système d'authentification robuste avec des droits d'accès différenciés (Administrateur / Utilisateur).</li>
-								 <li><strong>Déploiement :</strong> Configuration et mise en ligne de l'application sur un serveur embarqué <strong>Raspberry Pi 4</strong> (architecture ARM).</li>
-								 <li><strong>Gestion de projet :</strong> Utilisation de la méthode Agile/Scrum découpée en 4 sprints, calcul des charges et gestion des risques.</li>
-							  </ul>
+                              <p><strong>Compétences mises en œuvre :</strong><br>
+                                 <span class="badge">PHP</span> <span class="badge">SQL</span> <span class="badge">HTML / CSS</span> <span class="badge">Raspberry Pi</span>
+                                 <span class="badge">Méthodes Agiles / Scrum</span> <span class="badge">Gestion des risques</span> <span class="badge">Git / GitHub</span>
+                              </p>
 
-							  <p><strong>Compétences mises en œuvre :</strong><br>
-								 <span class="badge">PHP</span> <span class="badge">SQL</span> <span class="badge">HTML / CSS</span> <span class="badge">Raspberry Pi</span>
-								 <span class="badge">Méthodes Agiles / Scrum</span> <span class="badge">Gestion des risques</span> <span class="badge">Git / GitHub</span>
-							  </p>
-							  <a href="https://github.com/claraRL/S.A.-3-2025-2026" class="button" target="_blank">Voir le dépôt GitHub (Fork du projet)</a>
-						   </article>
+                              <!-- Boutons d'action -->
+                              <ul class="actions" style="margin-top: 20px;">
+                                 <li><a href="https://github.com/claraRL/S.A.-3-2025-2026" class="button" target="_blank">Voir le GitHub</a></li>
+                                 <li><a href="parcInfo.html" class="button primary">En savoir plus</a></li>
+                              </ul>
+                           </article>
 
 						   <!-- PROJET 2 : Application de Cagnotte (Python) -->
-						   <article class="post">
-							  <header>
-								 <h3>Application de Cagnotte (Python)</h3>
-							  </header>
-							  <div class="project-meta" style="color: #000000; margin-bottom: 15px;">
-								 <span><strong>Contexte :</strong> Projet individuel (2025)</span>
-							  </div>
+                           <article class="post">
+                              <header>
+                                 <h3>Application de Cagnotte (Python)</h3>
+                              </header>
+                              <div class="project-meta" style="color: #000000; margin-bottom: 15px;">
+                                 <span><strong>Contexte :</strong> Projet individuel (2025)</span>
+                              </div>
 
-							  <div class="image fit" style="background-color: #f7f3e3; border-radius: 8px;">
-								 <img src="images/home.png" alt="Page d'accueil de l'application" style="width: 100%; height: 200px; object-fit: contain;" />
-							  </div>
+                              <div class="image fit" style="background-color: #f7f3e3; border-radius: 8px;">
+                                 <img src="images/home.png" alt="Page d'accueil de l'application" style="width: 100%; height: 200px; object-fit: contain;" />
+                              </div>
 
-							  <p><strong>Objectif du projet :</strong><br>
-							  Concevoir une application de gestion de dépenses de groupe (type Tricount) avec un calcul automatique des remboursements.</p>
+                              <p><strong>Objectif du projet :</strong><br>
+                              Concevoir une application de gestion de dépenses de groupe (type Tricount) avec un calcul automatique des remboursements.</p>
 
-							  <p><strong>Mes réalisations & Solutions techniques :</strong></p>
-							  <ul style="margin-top: -10px; margin-bottom: 20px; text-align: left;">
-								 <li><strong>Architecture tri-interface :</strong> Application reliée à une même logique métier en Python (3 accès : Web, API REST et Terminal) avec une base de données SQLite.</li>
-								 <li><strong>Sécurité & Accès :</strong> Mise en place d'une authentification et d'une gestion fine des rôles (Administrateur / Utilisateur).</li>
-								 <li><strong>Conception :</strong> Séparation stricte des composants et architecture logicielle modulaire.</li>
-							  </ul>
-
-							  <p><strong>Compétences mises en œuvre :</strong><br>
-								 <span class="badge">Python</span> <span class="badge">IFlask</span> <span class="badge">API REST</span>
-								 <span class="badge">SQLite</span> <span class="badge">Git / GitHub</span>
-							  </p>
-							  <a href="https://github.com/claraRL/Architecture-log" class="button" target="_blank">Voir le dépôt GitHub</a>
-						   </article>
+                              <p><strong>Compétences mises en œuvre :</strong><br>
+                                 <span class="badge">Python</span> <span class="badge">Flask</span> <span class="badge">API REST</span>
+                                 <span class="badge">SQLite</span> <span class="badge">Git / GitHub</span>
+                              </p>
+                              
+                              <!-- Boutons d'action propres -->
+                              <ul class="actions" style="margin-top: 20px;">
+                                 <li><a href="https://github.com/claraRL/Architecture-log" class="button" target="_blank">Voir le GitHub</a></li>
+                                 <li><a href="cagnotte.html" class="button primary">En savoir plus</a></li>
+                              </ul>
+                            </article>
 
 						   <!-- PROJET 3 : De-RDF-to-MongoDB -->
-						   <article class="post">
-							  <header>
-								 <h3>Conversion et Injection de Données (De-RDF-to-MongoDB)</h3>
-							  </header>
-							  <div class="project-meta" style="color: #000000; margin-bottom: 15px;">
-								 <span><strong>Contexte :</strong> Projet technique personnel / open-source</span>
-							  </div>
+							<article class="post">
+								<header>
+									<h3>De-RDF-to-MongoDB</h3>
+								</header>
+								<div class="project-meta" style="color: #000000; margin-bottom: 15px;">
+									<span><strong>Contexte :</strong>Projet individuel (Cours MongoDB)</span>
+								</div>
 
-							  <div class="image fit" style="background-color: #f7f3e3; border-radius: 8px;">
-								 <img src="" alt="" style="width: 100%; height: 200px; object-fit: contain;" />
-							  </div>
+								<p><strong>Objectif du projet :</strong><br>
+								Traiter, transformer et stocker des structures de données complexes issues du web sémantique vers une base de données NoSQL.</p>
 
-							  <p><strong>Objectif du projet :</strong><br>
-							  Traiter, transformer et stocker des structures de données complexes issues du web sémantique vers une base de données NoSQL.</p>
+								<p><strong>Compétences mises en œuvre :</strong><br>
+									<span class="badge">Python</span> <span class="badge">MongoDB</span> <span class="badge">NoSQL</span> <span class="badge">Git / GitHub</span>
+									<span class="badge">Traitement de données</span>
+								</p>
 
-							  <p><strong>Mes réalisations & Solutions techniques :</strong></p>
-							  <ul style="margin-top: -10px; margin-bottom: 20px; text-align: left;">
-								 <li><strong>Traitement de données :</strong> Parsing et manipulation de fichiers de données structurées (RDF).</li>
-								 <li><strong>Intégration NoSQL :</strong> Connexion et écriture automatisée des flux transformés dans une base de données <strong>MongoDB</strong> via des scripts <strong>Python</strong>.</li>
-								 <li><strong>Architecture du code :</strong> Scripts modulaires, propres et versionnés.</li>
-							  </ul>
-
-							  <p><strong>Compétences mises en œuvre :</strong><br>
-								 <span class="badge">Python</span> <span class="badge">MongoDB</span> <span class="badge">NoSQL</span> <span class="badge">Git / GitHub</span>
-								 <span class="badge">Traitement de données</span> 
-							  </p>
-							  <a href="https://github.com/claraRL/De-RDF-to-MongoDB" class="button" target="_blank">Voir le dépôt GitHub</a>
-						   </article>
+								<ul class="actions" style="margin-top: 20px;">
+									<li><a href="https://github.com/claraRL/De-RDF-to-MongoDB" class="button" target="_blank">Voir le GitHub</a></li>
+									<li><a href="mongo.html" class="button primary">En savoir plus</a></li>
+								</ul>
+							</article>
 						</div>
 					</section>
 
@@ -228,12 +258,13 @@
 							  </div>
 						   </div>
 						</div>
-					</section>
+
+						</br>
 
 					<!-- 4. SECTION : Autres expériences -->
-					<section id="experiences" class="main">
+					
 						<header class="major">
-						   <h2>Autres expériences</h2>
+						   <h3>Autres expériences</h3>
 						</header>
 
 						<!-- STAGE DE 3ÈME (LE PLUS ANCIEN) -->
@@ -284,6 +315,16 @@
 
 					<hr />
 
+					<section id="softskills" class="main">
+						<header class="major"><h2>Soft Skills</h2></header>
+						<ul>
+							<li><strong>Résolution de problèmes :</strong> pendant mon stage, j’ai diagnostiqué des coupures de connexion et des extinctions aléatoires de mon pinceau connecté.</li>
+							<li><strong>Écoute :</strong> j’ai ajusté les réglages de l’outil après des essais avec l’artiste peintre et l’équipe.</li>
+							<li><strong>Travail en équipe :</strong> j’ai intégré mon script au logiciel de dessin de l’équipe et participé aux bilans hebdomadaires.</li>
+							<li><strong>Curiosité :</strong> venue des sciences de la vie, j’aime comprendre comment les choses fonctionnent avant de les coder.</li>
+						</ul>
+					</section>
+
 					<!-- 5. SECTION : FORMATIONS, COMPÉTENCES & DOSSIER DIVERS -->
 					<section id="parcours" class="main">
 						<header class="major">
@@ -296,8 +337,8 @@
 							<div class="col-6 col-12-small">
 								<h3>Mon Parcours Académique</h3>
 								<ul class="alt">
-									<li><strong>2025 - 2027 : BUT Informatique (3ème année)</strong><br>IUT de Vélizy, UVSQ - Spécialité Dev d'applications</li>
-									<li><strong>2024 - 2025 : Licence Informatique (2ème année)</strong><br>UFR des Sciences, UVSQ</li>
+									<li><strong>2025 - 2027 : BUT Informatique (3e année)</strong><br>IUT de Vélizy, UVSQ - Spécialité Dev d'applications</li>
+									<li><strong>2024 - 2025 : Licence Informatique (2e année)</strong><br>UFR des Sciences, UVSQ</li>
 									<li><strong>2023 - 2024 : Licence Double Diplôme Informatique - Sciences de la Vie</strong><br>Première année Biologie-Informatique, UVSQ</li>
 									<li><strong>2023 : Baccalauréat Général SVT - NSI (Option Maths)</strong><br>Lycée Arago, Paris</li>
 								</ul>
@@ -322,7 +363,7 @@
 
 						<header class="major">
 							<h2>Activités & Centres d'intérêt</h2>
-							<p>Découvrez comment mes passions extra-universitaires nourrissent mes soft skills de développeuse.</p>
+							<p>Deux passions qui demandent de la précision.</p>
 						</header>
 
 						<div class="row">
@@ -333,22 +374,15 @@
 										<img src="images/tir-a-l-arc.jpg" alt="Tir à l'arc" style="width: 100%; height: 280px; object-fit: cover; border-radius: 8px;">
 									</span>
 								</div>
-								<h4>Tir-à-l'arc (13 ans de pratique en loisir)</h4>
+								<h4>Tir à l'arc (14 ans de pratique en loisir)</h4>
 								<p style="line-height: 1.5;">
-									Pratiqué régulièrement à raison de 2 à 4 heures par semaine, le tir à l'arc est pour moi un véritable espace de ressourcement qui me permet de me vider l'esprit. Cette passion de longue date développe des qualités que je réinvestis directement dans mon quotidien en informatique :
+									14 ans de pratique, 2 à 4 heures par semaine. J’y ai appris la régularité et la concentration, et à analyser ma posture avant de tirer, comme un bug avant de le corriger.
 								</p>
-								<ul style="line-height: 1.5;">
-									<li><strong>Régularité & Rigueur :</strong> Une assiduité hebdomadaire qui demande de la constance, une qualité essentielle pour mener à bien des projets de développement sur le long terme.</li>
-									<li><strong>Concentration & Focus :</strong> Apprendre à faire abstraction de l'environnement pour se focaliser sur un objectif précis, idéal pour les sessions de code complexes.</li>
-									<li><strong>Gestion du stress & Patience :</strong> Prendre le temps d'analyser sa posture avant de tirer, une approche transférable à la résolution méthodique de bugs.</li>
-								</ul>
+							
 								<p style="margin-top: 15px;">
 									🔗 <a href="https://archers-usmtparis13.org/" target="_blank" style="font-weight: bold;">Visiter le site de mon club de tir à l'arc</a>
 								</p>
 								
-								<p>
-									<span class="badge">Régularité</span> <span class="badge">Concentration</span> <span class="badge">Patience</span>
-								</p>
 							</div>
 
 							<!-- COLONNE DROITE : CALLIGRAPHIE (1 PHOTO) -->
@@ -359,70 +393,13 @@
 								</div>
 								<h4>Calligraphie</h4>
 								<p style="line-height: 1.5;">
-									Initié à la calligraphie durant deux ans par un professeur au collège, je continue de pratiquer régulièrement cette discipline en loisir. Elle développe des compétences directement transposables dans mon parcours informatique :
-								</p>
-
-								<ul style="line-height: 1.5;">
-									<li><strong>Sens du détail :</strong> Une habitude de la rigueur visuelle utile pour concevoir et soigner l'ergonomie d'interfaces homme-machine (IHM).</li>
-									<li><strong>Patience :</strong> Un entraînement à la persévérance et à la concentration, indispensable lors des phases de débuggage de code.</li>
-									<li><strong>Structure et observation :</strong> Une attention portée aux espacements et aux formes qui m'aide à maintenir un code propre et bien indenté.</li>
-								</ul>
-								<p>
-									<span class="badge">Patience</span> <span class="badge">Sens du détail</span> <span class="badge">Observation</span>
+									Initiée pendant deux ans au collège, je la pratique toujours. Elle a développé mon sens du détail et des espacements, utile pour soigner une interface.
 								</p>
 							</div>
 						</div>
 					</section>
-							
-				<!-- Footer -->
-					<footer id="footer">
-						<section>
-						   <!-- Formulaire de contact -->
-						   <form method="get" action="mailto:clara.raluleroy@gmail.com" enctype="text/plain">
-							  <div class="fields">
-								 <div class="field">
-									<label for="name">Nom</label>
-									<input type="text" name="name" id="name" required />
-								 </div>
-								 <div class="field">
-									<label for="email">Email</label>
-									<input type="email" name="email" id="email" required />
-								 </div>
-								 <div class="field">
-									<label for="message">Message</label>
-									<textarea name="message" id="message" rows="3" required></textarea>
-								 </div>
-							  </div>
-							  <!-- Bouton calqué sur le style de tes projets et du bouton principal -->
-							  <ul class="actions special" style="margin-top: 20px;">
-								 <li><input type="submit" value="Envoyer un message" class="button primary" /></li>
-							  </ul>
-						   </form>
-						</section>
-						<section class="split contact">
-						   <section class="alt">
-							  <h3>Adresse</h3>
-							  <p>Paris (75020)</p>
-						   </section>
-						   <section>
-							  <h3>Téléphone</h3>
-							  <p><a href="tel:0695016797">06 95 01 67 97</a></p>
-						   </section>
-						   <section>
-							  <h3>Email</h3>
-							  <p><a href="mailto:clara.raluleroy@gmail.com">clara.raluleroy@gmail.com</a></p>
-						   </section>
-						   <section>
-							  <h3>Réseaux</h3>
-							  <ul class="icons alt">
-								 <li><a href="https://www.linkedin.com/in/clara-ralu-leroy" target="_blank" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-								 <li><a href="https://github.com/claraRL" target="_blank" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-							  </ul>
-						   </section>
-						</section>
-					 </footer>
-			   </div>
-
+				</div>	
+			</div>
 			<!-- Scripts -->
 			   <script src="assets/js/jquery.min.js"></script>
 			   <script src="assets/js/jquery.scrollex.min.js"></script>
